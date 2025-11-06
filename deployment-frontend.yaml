@@ -1,0 +1,23 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: signature-frontend
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: signature-frontend
+  template:
+    metadata:
+      labels:
+        app: signature-frontend
+    spec:
+      containers:
+        - name: signature-frontend
+          image: reportjenkinsacr1.azurecr.io/signature-frontend:v1
+          ports:
+            - containerPort: 8000
+          resources:
+            limits:
+              memory: "2Gi"
+              cpu: "1000m"

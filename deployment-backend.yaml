@@ -1,0 +1,23 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: signature-backend
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: signature-backend
+  template:
+    metadata:
+      labels:
+        app: signature-backend
+    spec:
+      containers:
+        - name: signature-backend
+          image: reportjenkinsacr1.azurecr.io/signature-backend:v1
+          ports:
+            - containerPort: 8000
+          resources:
+            limits:
+              memory: "2Gi"
+              cpu: "1000m"

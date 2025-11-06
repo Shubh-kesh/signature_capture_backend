@@ -1,0 +1,12 @@
+__pycache__/
+*.log
+*.mp4
+*.jpg
+*.png
+models/
+data/
+venv/
+.git/
+Dockerfile_bkp_base/
+Dockerfile.base/
+Dockerfile_multisplit/

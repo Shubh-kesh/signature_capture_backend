@@ -1,0 +1,16 @@
+services:
+  backend:
+    image: reportjenkinsacr1.azurecr.io/signature-backend:v5
+    container_name: backend
+    restart: always
+    ports:
+      - "8000:8000"
+
+  frontend:
+    image: reportjenkinsacr1.azurecr.io/signature-frontend:v6
+    container_name: frontend
+    restart: always
+    ports:
+      - "3000:443"
+    depends_on:
+      - backendc
