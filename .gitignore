@@ -1,0 +1,51 @@
+venv/
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtualenvs
+.venv/
+venv/
+env/
+ENV/
+
+# Editor / OS
+.vscode/
+.idea/
+*.iml
+.DS_Store
+
+# Tests / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Logs / DB / caches
+*.log
+logs/
+*.sqlite3
+*.db
+.cache/
+.mypy_cache/
+.ruff_cache/
+
+# Output / runtime artifacts (images, model runs)
+signatures/
+runs/
+weights/
+# If you keep a checked-in model, comment out the next line
+# app/utils/best_yolo_signature.pt
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+ML_models/
